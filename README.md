@@ -1,0 +1,2 @@
+# A-langchain-powered-AI-assistant-using-OpenAI-API-keys
+LangAssistant is an interactive AI assistant powered by LangChain and OpenAI-compatible models. It can chat, perform calculations, analyze datasets, and integrate with additional tools. Designed for developers and enthusiasts, it provides a flexible framework for building intelligent conversational agents, with easy integration of custom tools .
